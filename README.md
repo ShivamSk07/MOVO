@@ -35,3 +35,5 @@ MOVO is a next-generation cinema booking platform designed with a high-energy, c
 -   **Glassmorphism & Gradients**: Used throughout cards and overlays.
 -   **Responsive Layout**: Fully responsive grid systems for movies and events.
 -   **Micro-interactions**: Hover effects on cards, buttons, and seat selection.
+
+Live Preview - https://movoplex.netlify.app/
